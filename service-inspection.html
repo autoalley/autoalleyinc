@@ -1,0 +1,205 @@
+<!-- service-inspection.html -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>NYS Inspection | Automotive Alley</title>
+  <meta name="description" content="New York State inspections in Arcade and Marilla, NY with clear pass/fail guidance and next steps." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;650;800;900;950&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+</head>
+<body>
+  <header class="header">
+  <div class="container header-inner">
+
+    <a class="brand" href="index.html" aria-label="Automotive Alley Home">
+      <img src="assets/img/logo.png" alt="Automotive Alley logo">
+      <span><small></small></span>
+    </a>
+
+    <!-- Mobile Hamburger -->
+    <button
+      class="menu-btn"
+      type="button"
+      aria-controls="mobileMenu"
+      aria-expanded="false"
+      aria-label="Open menu"
+    >
+      <span></span><span></span><span></span>
+    </button>
+
+    <!-- FULLSCREEN Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <div class="mobile-menu__panel">
+        <button class="menu-close" type="button" data-menu-close aria-label="Close menu">✕</button>
+
+        <nav class="mobile-nav">
+          <a data-nav href="index.html">Home</a>
+          <a data-nav href="services.html">Services</a>
+          <a data-nav href="locations.html">Locations</a>
+          <a data-nav href="gallery.html">Gallery</a>
+          <a data-nav href="about.html">About Us</a>
+          <a data-nav href="contact.html">Contact Us</a>
+<a data-nav href="makes-models.html">Vehicles</a>
+        </nav>
+      </div>
+    </div>
+
+    <!-- Desktop Navigation -->
+    <nav class="nav" aria-label="Primary">
+      <a data-nav href="index.html">Home</a>
+      <a data-nav href="services.html">Services</a>
+      <a data-nav href="locations.html">Locations</a>
+      <a data-nav href="gallery.html">Gallery</a>
+      <a data-nav href="about.html">About Us</a>
+      <a data-nav href="contact.html">Contact Us</a>
+<a data-nav href="makes-models.html">Vehicles</a>
+    </nav>
+
+    <!-- Desktop CTA -->
+    <div class="cta">
+      <!-- Desktop header CTA (kept for web; hidden on mobile by CSS) -->
+      <div class="cta">
+        <div class="call-dropdown" data-default="arcade">
+  <button class="btn ghost call-toggle" type="button" aria-expanded="false" aria-haspopup="menu">
+    
+    <span>Call</span>
+    <span class="chev" aria-hidden="true">▾</span>
+  </button>
+
+  <div class="call-menu" role="menu" aria-label="Call a location">
+    <a class="call-item" role="menuitem" href="tel:7167078010" data-loc="arcade">
+      <span class="pin" aria-hidden="true">📍</span>
+      <span class="call-text">
+        <b>Arcade</b>
+        <small>716-707-8010</small>
+      </span>
+    </a>
+
+    <a class="call-item" role="menuitem" href="tel:7167074010" data-loc="marilla">
+      <span class="pin" aria-hidden="true">📍</span>
+      <span class="call-text">
+        <b>Marilla</b>
+        <small>716-707-4010</small>
+      </span>
+    </a>
+  </div>
+</div>
+      <a class="btn primary" href="schedule.html">Schedule</a>
+    </div>
+
+  </div>
+</header>
+
+  <main class="section">
+    <div class="container">
+      <a class="kicker" href="services.html">← Back to Services</a>
+      <div class="hr"></div>
+
+      <div class="card">
+        <h1 class="h1" style="margin:0 0 10px">NYS Inspection</h1>
+        <img src="assets/img/svc-inspection.jpg" alt="NYS inspection service" style="border-radius:16px;border:1px solid rgba(255,255,255,.12);margin-bottom:12px;max-height:260px;object-fit:cover;width:100%;">
+        <p class="lead">
+          State inspection with straightforward results. If anything affects pass/fail,
+          we’ll explain it clearly and walk you through your options.
+        </p>
+
+        <div class="grid" style="margin-top:12px">
+          <div class="card soft">
+            <h3 style="margin:0 0 8px">What to Expect</h3>
+            <p class="lead">Required NYS checks and a clear explanation of results.</p>
+          </div>
+          <div class="card soft">
+            <h3 style="margin:0 0 8px">Helpful Prep</h3>
+            <p class="lead">If you’re concerned, schedule early to leave time for repairs if needed.</p>
+          </div>
+          <div class="card soft">
+            <h3 style="margin:0 0 8px">Common Fail Items</h3>
+            <p class="lead">Lights, tires, brakes, wipers, emissions-related issues (where applicable).</p>
+          </div>
+        </div>
+
+        <div class="hr"></div>
+        <div class="cta">
+          <a class="btn" href="locations.html">Choose Location</a>
+          <a class="btn primary" href="schedule.html?service=inspection">Schedule Inspection</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="grid">
+        <div>
+          <b>Automotive Alley</b><br>
+          <span class="small">Honest, professional auto repair in Western New York.</span>
+          <div class="hr"></div>
+          <span class="small"><b>Hours:</b> Mon–Thu 7:00am–6:00pm</span>
+        </div>
+        <div>
+          <b>Locations</b><br>
+          <span class="small">
+            <b>Arcade:</b> 11931 Rt 98, Arcade, NY 14009<br>
+            <b>Phone:</b> <a href="tel:7167078010">716-707-8010</a>
+          </span>
+          <div class="hr"></div>
+          <span class="small">
+            <b>Marilla:</b> 601 Two Rod Rd, Marilla, NY 14102<br>
+            <b>Phone:</b> <a href="tel:7167074010">716-707-4010</a>
+          </span>
+        </div>
+        <div>
+          <b>Quick Links</b><br>
+          <span class="small">
+            <a href="services.html"><b>Services</b></a><br>
+            <a href="about.html"><b>About</b></a><br>
+            <a href="gallery.html"><b>Gallery</b></a><br>
+            <a href="locations.html"><b>Maps & Hours</b></a><br>
+            <a href="contact.html"><b>Contact</b></a><br>
+            <a href="makes-models.html"><b>Vehicles</b></a>
+          </span>
+          <div class="hr"></div>
+          <a class="btn primary" href="schedule.html">Schedule</a>
+        </div>
+      </div>
+
+      <div class="hr"></div>
+      <div class="small">© <span id="year"></span> Automotive Alley</div>
+    </div>
+  </footer>
+
+  <div class="mobilebar" aria-label="Mobile quick actions">
+  <div class="mobilebar-inner">
+
+    <!-- Call dropdown -->
+    <div class="call-dropdown mobile-call" data-default="arcade">
+      <button class="btn ghost call-toggle" type="button" aria-expanded="false" aria-haspopup="menu">
+       
+        <span>Call</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+
+      <div class="call-menu" role="menu" aria-label="Call a location">
+        <a class="call-item" role="menuitem" href="tel:7167078010" data-loc="arcade">
+          <span class="pin" aria-hidden="true">📍</span>
+          <span class="call-text"><b>Arcade</b><small>716-707-8010</small></span>
+        </a>
+        <a class="call-item" role="menuitem" href="tel:7167074010" data-loc="marilla">
+          <span class="pin" aria-hidden="true">📍</span>
+          <span class="call-text"><b>Marilla</b><small>716-707-4010</small></span>
+        </a>
+      </div>
+    </div>
+      <a class="primary" href="schedule.html">Schedule</a>
+      <a href="locations.html">Directions</a>
+    </div>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

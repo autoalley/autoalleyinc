@@ -1,0 +1,499 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Careers | Automotive Alley</title>
+  <meta name="description" content="Careers at Automotive Alley — current openings, benefits, and online application." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;650;800;900;950&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <style>
+    /* Page-specific small tweaks for careers page */
+    .careers-hero{
+      padding: 44px 0;
+      text-align: left;
+    }
+    @media(max-width:760px){
+      .careers-hero{ text-align: center; }
+    }
+    .careers-intro{ max-width:980px; margin:0 auto 18px; }
+    .jobs-list{ display:grid; gap:14px; margin:18px 0; }
+    .job{
+      background: rgba(255,255,255,.03);
+      border:1px solid rgba(255,255,255,.08);
+      padding:16px;
+      border-radius:14px;
+    }
+    .job h3{ margin:0 0 8px; font-weight:950; }
+    .job p{ margin:0 0 10px; color:rgba(255,255,255,.82) }
+    .apply-box{
+      margin-top:22px;
+      max-width:920px;
+      margin-left:auto;margin-right:auto;
+      border-radius:16px;padding:18px;
+      background: rgba(255,255,255,.03);
+      border:1px solid rgba(255,255,255,.08);
+    }
+    .form-grid{ display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+    @media(max-width:760px){ .form-grid{ grid-template-columns:1fr; } }
+    .file-note{ font-size:13px; color:var(--muted); margin-top:6px; }
+    .form-success, .form-error{ display:none; padding:12px 14px; border-radius:12px; margin-top:12px; }
+    .form-success{ background: rgba(34,139,34,.12); border:1px solid rgba(34,139,34,.18); color:#dff0d8; }
+    .form-error{ background: rgba(220,20,60,.06); border:1px solid rgba(220,20,60,.14); color:#ffdede; }
+    .btn-file{
+      display:inline-flex;align-items:center;gap:8px;padding:10px 12px;border-radius:12px;border:1px solid rgba(255,255,255,.14);
+      background: rgba(255,255,255,.04); color:var(--text); font-weight:900; cursor:pointer;
+    }
+    .small-muted{ color:var(--muted); font-size:13px; }
+
+/* Careers form grid (matches clean schedule style) */
+.careers-grid{
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  gap:12px;
+}
+@media(max-width:760px){
+  .careers-grid{ grid-template-columns: 1fr; }
+}
+
+  </style>
+</head>
+
+<body>
+  <!-- Header (matches your site header structure) -->
+  <header class="header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Automotive Alley Home">
+        <img src="assets/img/logo.png" alt="Automotive Alley logo">
+        <span><small></small></span>
+      </a>
+
+      <!-- Mobile hamburger -->
+      <button
+        class="menu-btn"
+        type="button"
+        aria-controls="mobileMenu"
+        aria-expanded="false"
+        aria-label="Open menu"
+      >
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+        <div class="mobile-menu__overlay" data-menu-close></div>
+
+        <div class="mobile-menu__panel" role="dialog" aria-modal="true" aria-label="Site menu">
+          <button class="menu-close" type="button" data-menu-close aria-label="Close menu">✕</button>
+
+          <nav class="mobile-nav" aria-label="Mobile">
+            <a data-nav href="index.html">Home</a>
+            <a data-nav href="services.html">Services</a>
+            <a data-nav href="locations.html">Locations</a>
+            <a data-nav href="gallery.html">Gallery</a>
+            <a data-nav href="about.html">About Us</a>
+            <a data-nav href="contact.html">Contact Us</a>
+<a data-nav href="careers.html">Vehicles</a>
+          </nav>
+        </div>
+      </div>
+
+      <!-- Desktop nav -->
+      <nav class="nav" aria-label="Primary">
+        <a data-nav href="index.html">Home</a>
+        <a data-nav href="services.html">Services</a>
+        <a data-nav href="locations.html">Locations</a>
+        <a data-nav href="gallery.html">Gallery</a>
+        <a data-nav href="about.html">About Us</a>
+        <a data-nav href="contact.html">Contact Us</a>
+<a data-nav href="careers.html">Vehicles</a>
+      </nav>
+
+      <!-- Desktop CTA -->
+      <div class="cta">
+        <div class="call-dropdown" data-default="arcade">
+          <button class="btn ghost call-toggle" type="button" aria-expanded="false" aria-haspopup="menu">
+            <span>Call</span>
+            <span class="chev" aria-hidden="true">▾</span>
+          </button>
+
+          <div class="call-menu" role="menu" aria-label="Call a location">
+            <a class="call-item" role="menuitem" href="tel:7167078010" data-loc="arcade">
+              <span class="pin" aria-hidden="true">📍</span>
+              <span class="call-text">
+                <b>Arcade</b>
+                <small>716-707-8010</small>
+              </span>
+            </a>
+
+            <a class="call-item" role="menuitem" href="tel:7167074010" data-loc="marilla">
+              <span class="pin" aria-hidden="true">📍</span>
+              <span class="call-text">
+                <b>Marilla</b>
+                <small>716-707-4010</small>
+              </span>
+            </a>
+          </div>
+        </div>
+
+        <a class="btn primary" href="schedule.html">Schedule</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero careers-hero">
+      <div class="container hero-inner careers-intro">
+        <h1 style="margin:0 0 8px">Join the Automotive Alley Team</h1>
+        <p class="lead" style="margin:0 0 12px">
+          We’re a family-operated auto repair shop serving Western New York since 2014. We hire for attitude, skill, and a commitment to quality.
+          See current openings below — or use the quick application form at the bottom to apply now.
+        </p>
+
+        <div class="cta" style="margin-top:12px">
+          <a class="btn primary" href="contact.html">Contact Us</a>
+          <a class="btn" href="locations.html">Locations & Hours</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="card">
+          <span class="kicker">Why Work Here</span>
+          <h2 style="margin:10px 0 10px;letter-spacing:-.2px">Benefits & Culture</h2>
+
+          <div class="list" style="margin-bottom:14px">
+            <div class="item"><span class="dot"></span><div><b>4-Day Work Week</b><span class="muted"> — focused schedules, steady workflow.</span></div></div>
+            <div class="item"><span class="dot"></span><div><b>Modern Tools & Diagnostics</b><span class="muted"> — digital inspections & up-to-date equipment.</span></div></div>
+            <div class="item"><span class="dot"></span><div><b>Competitive Pay & Training</b><span class="muted"> — growth opportunities and certifications.</span></div></div>
+            <div class="item"><span class="dot"></span><div><b>Respectful, Team-First Shop</b><span class="muted"> — clean facility, supportive leadership.</span></div></div>
+          </div>
+
+          <div class="hr"></div>
+
+          <h2 style="margin:10px 0 10px;letter-spacing:-.2px">Open Positions</h2>
+          <div class="jobs-list">
+            <div class="job">
+              <h3>Automotive Technician</h3>
+              <p class="muted">Full-Time: Diagnose and repair a variety of vehicles; use modern diagnostic tools; deliver quality workmanship.</p>
+              <ul class="small muted">
+                <li>Experience preferred (ASE a plus)</li>
+                <li>Strong diagnostic skills</li>
+                <li>Comfort with digital inspection tools</li>
+              </ul>
+            </div>
+
+            <div class="job">
+              <h3>Service Writer / Customer Advisor</h3>
+              <p class="muted">Full-Time: Manage customer intake, communicate recommended services, and coordinate scheduling.</p>
+              <ul class="small muted">
+                <li>Excellent communication & organization</li>
+                <li>Experience with shop management / CRM helpful</li>
+              </ul>
+            </div>
+
+            <div class="job">
+              <h3>Apprentice / Entry-Level Technician</h3>
+              <p class="muted">Paid training available. Opportunity to grow into a certified technician role.</p>
+              <ul class="small muted">
+                <li>Willingness to learn and a strong work ethic</li>
+                <li>Basic hand tools & shop safety awareness</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="hr"></div>
+
+          <h2 style="margin:10px 0 10px;letter-spacing:-.2px">How to Apply</h2>
+          <p class="lead muted" style="margin:0 0 12px">
+            Use the form below to apply online — upload your resume and type a short message describing your experience. We review all submissions and follow up with qualified candidates.
+          </p>
+
+          <!-- APPLICATION FORM
+               Uses Netlify Forms: data-netlify="true"
+               Name must match the hidden input "form-name" for Netlify.
+               File uploads supported by Netlify (ensure site has Forms enabled).
+          -->
+          <div class="card soft" style="max-width:920px;margin:22px auto 0;">
+  <span class="kicker">Application</span>
+  <h2 style="margin:10px 0 10px;letter-spacing:-.2px">Apply Online</h2>
+  <p class="lead">Fill out the form below and upload your resume. We’ll review and follow up with qualified applicants.</p>
+
+  <form
+  id="careersForm"
+  action="https://formspree.io/f/xdallegd"
+  method="POST"
+  enctype="multipart/form-data"
+  class="form"
+  novalidate
+>
+<input type="hidden" name="_subject" value="New Job Application - Automotive Alley">
+          <input type="hidden" name="_replyto" value="">
+          <input type="hidden" name="_next" value="thanks.html">
+          <input type="text" name="_gotcha" style="display:none">
+
+    <input type="hidden" name="form-name" value="careers" />
+    <input type="hidden" name="bot-field" />
+
+    <div class="careers-grid">
+      <div class="field">
+        <label for="appName">Full Name *</label>
+        <input id="appName" name="name" type="text" required placeholder="Jane Doe" />
+      </div>
+
+      <div class="field">
+        <label for="appPhone">Phone *</label>
+        <input id="appPhone" name="phone" type="tel" required placeholder="___-___-____" />
+      </div>
+
+      <div class="field">
+        <label for="appEmail">Email *</label>
+        <input id="appEmail" name="email" type="email" required placeholder="you@example.com" />
+      </div>
+
+      <div class="field">
+        <label for="appPosition">Position Applying For *</label>
+        <select id="appPosition" name="position" required>
+          <option value="" disabled selected>Select…</option>
+          <option>Automotive Technician</option>
+          <option>Service Writer / Customer Advisor</option>
+          <option>Apprentice / Entry-Level Technician</option>
+          <option>Other</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="appExp">Years of Experience *</label>
+        <input id="appExp" name="experience" type="number" min="0" placeholder="e.g. 5" />
+      </div>
+
+      <div class="field">
+        <label for="appLocation">Preferred Location *</label>
+        <select id="appLocation" name="preferred_location" required>
+          <option value="" disabled selected>Select…</option>
+          <option>Arcade</option>
+          <option>Marilla</option>
+          <option>No preference</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="field">
+      <label for="appMessage">Brief Message (Cover Note) *</label>
+      <textarea id="appMessage" name="message" rows="4" placeholder="Tell us about your experience and why you'd be a good fit."></textarea>
+    </div>
+
+    <div class="field">
+      <label for="appResume">Upload Resume (PDF or DOCX) *</label>
+      <input id="appResume" name="resume" type="file" accept=".pdf,.doc,.docx" required />
+      <p class="note">Max file size: 10 MB. Accepted: PDF, DOC, DOCX.</p>
+    </div>
+
+    <button id="submitBtn" class="btn primary" type="submit">Submit Application</button>
+
+    <div id="formSpinner" class="small muted" style="display:none;margin-top:10px">Sending…</div>
+    <div id="formSuccess" class="card" style="display:none;margin-top:12px;border-color:rgba(34,139,34,.22);background:rgba(34,139,34,.10)">
+      <b>Thanks — your application was submitted.</b>
+    </div>
+    <div id="formError" class="card" style="display:none;margin-top:12px;border-color:rgba(220,20,60,.22);background:rgba(220,20,60,.08)">
+      <b>Something went wrong.</b> Please try again.
+    </div>
+  </form>
+</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="grid">
+        <div>
+          <b>Automotive Alley</b><br>
+          <span class="small">Honest, professional auto repair in Western New York.</span>
+          <div class="hr"></div>
+          <span class="small"><b>Hours:</b> Mon–Thu 7:00am–6:00pm</span>
+        </div>
+        <div>
+          <b>Locations</b><br>
+          <span class="small">
+            <b>Arcade:</b> 11931 Rt 98, Arcade, NY 14009<br>
+            <b>Phone:</b> <a href="tel:7167078010">716-707-8010</a>
+          </span>
+          <div class="hr"></div>
+          <span class="small">
+            <b>Marilla:</b> 601 Two Rod Rd, Marilla, NY 14102<br>
+            <b>Phone:</b> <a href="tel:7167074010">716-707-4010</a>
+          </span>
+        </div>
+        <div>
+          <b>Quick Links</b><br>
+          <span class="small">
+            <a href="services.html"><b>Services</b></a><br>
+            <a href="about.html"><b>About Us</b></a><br>
+            <a href="gallery.html"><b>Gallery</b></a><br>
+            <a href="locations.html"><b>Maps & Hours</b></a><br>
+            <a href="contact.html"><b>Contact Us</b></a><br>
+            <a href="careers.html"><b>Careers</b></a>
+<a href="makes-models.html"><b>Vehicles</b></a><br>
+          </span>
+          <div class="hr"></div>
+          <a class="btn primary" href="schedule.html">Schedule</a>
+        </div>
+      </div>
+
+      <div class="hr"></div>
+      <div class="small">© <span id="year"></span> Automotive Alley</div>
+    </div>
+  </footer>
+
+  <!-- Sticky Mobile Bottom Bar (same as site) -->
+  <div class="mobilebar" aria-label="Mobile quick actions">
+    <div class="mobilebar-inner">
+      <div class="call-dropdown mobile-call" data-default="arcade">
+        <button class="btn ghost call-toggle" type="button" aria-expanded="false" aria-haspopup="menu">
+          <span>Call</span>
+          <span class="chev" aria-hidden="true">▾</span>
+        </button>
+
+        <div class="call-menu" role="menu" aria-label="Call a location">
+          <a class="call-item" role="menuitem" href="tel:7167078010" data-loc="arcade">
+            <span class="pin" aria-hidden="true">📍</span>
+            <span class="call-text"><b>Arcade</b><small>716-707-8010</small></span>
+          </a>
+          <a class="call-item" role="menuitem" href="tel:7167074010" data-loc="marilla">
+            <span class="pin" aria-hidden="true">📍</span>
+            <span class="call-text"><b>Marilla</b><small>716-707-4010</small></span>
+          </a>
+        </div>
+      </div>
+
+      <a class="primary" href="schedule.html">Schedule</a>
+      <a href="locations.html">Directions</a>
+    </div>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+  <script>
+    // small inline helpers for the careers form (file preview, client checks)
+    (function(){
+      // year
+      const y = document.getElementById("year");
+      if (y) y.textContent = new Date().getFullYear();
+
+      // file chooser UI
+      const fileInput = document.getElementById("appResume");
+      const fileName = document.getElementById("fileName");
+      const MAX_BYTES = 10 * 1024 * 1024; // 10MB
+
+      if (fileInput){
+        fileInput.addEventListener("change", (e)=>{
+          const f = fileInput.files[0];
+          if (!f){
+            fileName.textContent = "No file selected";
+            return;
+          }
+          if (f.size > MAX_BYTES){
+            alert("Resume exceeds 10 MB. Please upload a smaller file.");
+            fileInput.value = "";
+            fileName.textContent = "No file selected";
+            return;
+          }
+          fileName.textContent = f.name;
+        });
+
+        // connect visible button to file input
+        document.querySelectorAll(".btn-file").forEach(btn=>{
+          btn.addEventListener("click", (ev)=>{
+            ev.preventDefault();
+            fileInput.click();
+          });
+        });
+      }
+
+      // form submission (progress + friendly messages)
+      const form = document.getElementById("careersForm");
+      const submitBtn = document.getElementById("submitBtn");
+      const formSuccess = document.getElementById("formSuccess");
+      const formError = document.getElementById("formError");
+      const formSpinner = document.getElementById("formSpinner");
+
+      if (form){
+        form.addEventListener("submit", function(e){
+          // let Netlify process it (no AJAX) — but we still do client validation and show spinner
+          // Prevent double submit
+          submitBtn.disabled = true;
+          formSpinner.style.display = "inline-block";
+          formSuccess.style.display = "none";
+          formError.style.display = "none";
+
+          // Basic required checks
+          const name = document.getElementById("appName").value.trim();
+          const email = document.getElementById("appEmail").value.trim();
+          const phone = document.getElementById("appPhone").value.trim();
+          const pos = document.getElementById("appPosition").value;
+
+          if (!name || !email || !phone || !pos){
+            e.preventDefault();
+            submitBtn.disabled = false;
+            formSpinner.style.display = "none";
+            formError.textContent = "Please complete required fields (name, phone, email, position).";
+            formError.style.display = "block";
+            return;
+          }
+
+          // Allow normal submit to Netlify. Netlify will respond with redirect to the same page,
+          // but to keep user on page and show success, use a 1s timeout to show success state.
+          // If you prefer instant redirect to thank-you page, configure Netlify form settings instead.
+          setTimeout(()=> {
+            formSpinner.style.display = "none";
+            formSuccess.style.display = "block";
+            submitBtn.disabled = false;
+            form.reset();
+            fileName.textContent = "No file selected";
+          }, 900);
+
+          // Note: we do not call e.preventDefault() so Netlify will receive the POST.
+        });
+      }
+
+      // Make sure mobile menu open/close (so header works on this page)
+      // If your main.js already handles this, this duplicate is safe (it guards for missing elements).
+      document.addEventListener("DOMContentLoaded", () => {
+        const menu = document.getElementById("mobileMenu");
+        const openBtn = document.querySelector(".menu-btn");
+        const closeBtn = document.querySelector(".menu-close");
+
+        if (menu && openBtn && closeBtn){
+          const openMenu = () => {
+            menu.classList.add("open");
+            openBtn.classList.add("is-open");
+            openBtn.setAttribute("aria-expanded", "true");
+            menu.setAttribute("aria-hidden", "false");
+            document.body.style.overflow = "hidden";
+          };
+          const closeMenu = () => {
+            menu.classList.remove("open");
+            openBtn.classList.remove("is-open");
+            openBtn.setAttribute("aria-expanded", "false");
+            menu.setAttribute("aria-hidden", "true");
+            document.body.style.overflow = "";
+          };
+
+          openBtn.addEventListener("click", ()=> {
+            if (menu.classList.contains("open")) closeMenu();
+            else openMenu();
+          });
+          closeBtn.addEventListener("click", closeMenu);
+          menu.querySelectorAll("a").forEach((a) => a.addEventListener("click", closeMenu));
+          menu.addEventListener("click", (e)=>{ if (e.target === menu) closeMenu(); });
+          document.addEventListener("keydown", (e)=>{ if (e.key === "Escape") closeMenu(); });
+        }
+      });
+
+    })();
+  </script>
+</body>
+</html>

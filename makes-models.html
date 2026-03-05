@@ -1,0 +1,639 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Makes & Models We Service | Automotive Alley</title>
+  <meta name="description" content="Browse vehicle makes and models Automotive Alley services in Arcade and Marilla, NY." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;650;800;900;950&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+</head>
+
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Automotive Alley Home">
+        <img src="assets/img/logo.png" alt="Automotive Alley logo">
+        <span><small></small></span>
+      </a>
+
+      <!-- Mobile hamburger (only shows on mobile via CSS) -->
+      <button
+        class="menu-btn"
+        type="button"
+        aria-controls="mobileMenu"
+        aria-expanded="false"
+        aria-label="Open menu"
+      >
+        <span></span><span></span><span></span>
+      </button>
+
+      <!-- Mobile menu (only functions on mobile via CSS/JS) -->
+      <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+        <div class="mobile-menu__overlay" data-menu-close></div>
+
+        <div class="mobile-menu__panel" role="dialog" aria-modal="true" aria-label="Site menu">
+          <button class="menu-close" type="button" data-menu-close aria-label="Close menu">✕</button>
+
+          <nav class="mobile-nav" aria-label="Mobile">
+            <a data-nav href="index.html">Home</a>
+            <a data-nav href="services.html">Services</a>
+            <a data-nav href="locations.html">Locations</a>
+            <a data-nav href="gallery.html">Gallery</a>
+            <a data-nav href="about.html">About Us</a>
+            <a data-nav href="contact.html">Contact Us</a>
+            <a data-nav href="makes-models.html">Vehicles</a>
+          </nav>
+        </div>
+      </div>
+
+      <!-- Desktop nav (stays for web/desktop; hidden on mobile by CSS) -->
+      <nav class="nav" aria-label="Primary">
+        <a data-nav href="index.html">Home</a>
+        <a data-nav href="services.html">Services</a>
+        <a data-nav href="locations.html">Locations</a>
+        <a data-nav href="gallery.html">Gallery</a>
+        <a data-nav href="about.html">About Us</a>
+        <a data-nav href="contact.html">Contact Us</a>
+        <a data-nav href="makes-models.html">Vehicles</a>
+      </nav>
+
+      <!-- Desktop header CTA (kept for web; hidden on mobile by CSS) -->
+      <div class="cta">
+        <div class="call-dropdown" data-default="arcade">
+          <button class="btn ghost call-toggle" type="button" aria-expanded="false" aria-haspopup="menu">
+            <span>Call</span>
+            <span class="chev" aria-hidden="true">▾</span>
+          </button>
+
+          <div class="call-menu" role="menu" aria-label="Call a location">
+            <a class="call-item" role="menuitem" href="tel:7167078010" data-loc="arcade">
+              <span class="pin" aria-hidden="true">📍</span>
+              <span class="call-text">
+                <b>Arcade</b>
+                <small>716-707-8010</small>
+              </span>
+            </a>
+
+            <a class="call-item" role="menuitem" href="tel:7167074010" data-loc="marilla">
+              <span class="pin" aria-hidden="true">📍</span>
+              <span class="call-text">
+                <b>Marilla</b>
+                <small>716-707-4010</small>
+              </span>
+            </a>
+          </div>
+        </div>
+
+        <a class="btn primary" href="schedule.html">Schedule</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="card">
+          <span class="kicker">Makes & Models</span>
+          <h1 style="margin:10px 0 10px;letter-spacing:-.2px">Browse Makes & Models We Service</h1>
+          <p class="lead" style="max-width:900px">
+            Automotive Alley services ALL domestic and import vehicles — including newer models and classic cars —
+            in Arcade and Marilla, NY. Select a make to view common models.
+          </p>
+
+          <div class="hr"></div>
+
+          <div class="form" style="max-width:560px">
+            <div class="field">
+              <label for="makeSelect">View Makes</label>
+              <select id="makeSelect" name="makeSelect" required>
+                <option value="" selected disabled>Select…</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="hr"></div>
+
+          <div id="makeTitle" style="font-weight:950;font-size:22px;letter-spacing:-.2px"></div>
+          <p id="makeNote" class="muted" style="margin:6px 0 0"></p>
+
+          <div id="modelsGrid" class="models-grid" style="margin-top:14px"></div>
+
+          <div class="hr"></div>
+
+          
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="grid">
+        <div>
+          <b>Automotive Alley</b><br>
+          <span class="small">Honest, professional auto repair in Western New York.</span>
+          <div class="hr"></div>
+          <span class="small"><b>Hours:</b> Mon–Thu 7:00am–6:00pm</span>
+        </div>
+        <div>
+          <b>Locations</b><br>
+          <span class="small">
+            <b>Arcade:</b> 11931 Rt 98, Arcade, NY 14009<br>
+            <b>Phone:</b> <a href="tel:7167078010">716-707-8010</a>
+          </span>
+          <div class="hr"></div>
+          <span class="small">
+            <b>Marilla:</b> 601 Two Rod Rd, Marilla, NY 14102<br>
+            <b>Phone:</b> <a href="tel:7167074010">716-707-4010</a>
+          </span>
+        </div>
+        <div>
+          <b>Quick Links</b><br>
+          <span class="small">
+            <a href="services.html"><b>Services</b></a><br>
+            <a href="about.html"><b>About</b></a><br>
+            <a href="gallery.html"><b>Gallery</b></a><br>
+            <a href="locations.html"><b>Maps & Hours</b></a><br>
+            <a href="contact.html"><b>Contact</b></a><br>
+            <a href="makes-models.html"><b>Vehicles</b></a>
+          </span>
+          <div class="hr"></div>
+          <a class="btn primary" href="schedule.html">Schedule</a>
+        </div>
+      </div>
+
+      <div class="hr"></div>
+      <div class="small">© <span id="year"></span> Automotive Alley</div>
+    </div>
+  </footer>
+
+  <!-- Sticky Mobile Bottom Bar -->
+  <div class="mobilebar" aria-label="Mobile quick actions">
+    <div class="mobilebar-inner">
+
+      <!-- Call dropdown -->
+      <div class="call-dropdown mobile-call" data-default="arcade">
+        <button class="btn ghost call-toggle" type="button" aria-expanded="false" aria-haspopup="menu">
+          <span>Call</span>
+          <span class="chev" aria-hidden="true">▾</span>
+        </button>
+
+        <div class="call-menu" role="menu" aria-label="Call a location">
+          <a class="call-item" role="menuitem" href="tel:7167078010" data-loc="arcade">
+            <span class="pin" aria-hidden="true">📍</span>
+            <span class="call-text"><b>Arcade</b><small>716-707-8010</small></span>
+          </a>
+          <a class="call-item" role="menuitem" href="tel:7167074010" data-loc="marilla">
+            <span class="pin" aria-hidden="true">📍</span>
+            <span class="call-text"><b>Marilla</b><small>716-707-4010</small></span>
+          </a>
+        </div>
+      </div>
+
+      <a class="primary" href="schedule.html">Schedule</a>
+      <a href="locations.html">Directions</a>
+    </div>
+  </div>
+
+  <!-- Page script (no external libs) -->
+  <script>
+    // ==========================================
+    // Makes & Models data (edit anytime)
+    // Optional images path:
+    // assets/img/models/<make-slug>/<model-slug>.jpg
+    // Example: assets/img/models/toyota/camry.jpg
+    // If image missing => "Photo coming soon"
+    // ==========================================
+    const MAKES = [
+
+{
+  make:"Acura",
+  slug:"acura",
+  note:"Popular Acura models we service.",
+  models:["MDX","RDX","TLX","ILX"],
+  otherModels:["NSX","Integra","RLX","TSX","TL"]
+},
+
+{
+  make:"Audi",
+  slug:"audi",
+  note:"Popular Audi models we service.",
+  models:["A4","A6","Q5","Q7"],
+  otherModels:["A3","A5","A7","A8","Q3","Q8","TT","R8","e-tron"]
+},
+
+{
+  make:"BMW",
+  slug:"bmw",
+  note:"Popular BMW models we service.",
+  models:["3 Series","5 Series","X1","X3","X5"],
+  otherModels:["2 Series","4 Series","7 Series","8 Series","X2","X4","X6","X7","Z4","i4","iX"]
+},
+
+{
+  make:"Buick",
+  slug:"buick",
+  note:"Popular Buick models we service.",
+  models:["Enclave","Encore","Envision"],
+  otherModels:["LaCrosse","Regal","Verano","Park Avenue","Lucerne"]
+},
+
+{
+  make:"Cadillac",
+  slug:"cadillac",
+  note:"Popular Cadillac models we service.",
+  models:["Escalade","XT5","XT6"],
+  otherModels:["CT4","CT5","CT6","ATS","CTS","SRX","XTS","LYRIQ"]
+},
+
+{
+  make:"Chevrolet",
+  slug:"chevrolet",
+  note:"Popular Chevrolet models we service.",
+  models:["Silverado","Equinox","Tahoe","Traverse","Suburban","Malibu","Colorado"],
+  otherModels:["Camaro","Blazer","Trailblazer","Impala","Cruze","Spark","Avalanche","Express","Corvette","SS"]
+},
+
+{
+  make:"Chrysler",
+  slug:"chrysler",
+  note:"Popular Chrysler models we service.",
+  models:["Pacifica","300"],
+  otherModels:["Town & Country","Voyager","Sebring","PT Cruiser"]
+},
+
+{
+  make:"Dodge",
+  slug:"dodge",
+  note:"Popular Dodge models we service.",
+  models:["Durango","Charger","Challenger"],
+  otherModels:["Journey","Grand Caravan","Dart","Avenger","Caliber","Nitro","Magnum","Dakota"]
+},
+
+{
+  make:"Ford",
+  slug:"ford",
+  note:"Popular Ford models we service.",
+  models:["F-150","Escape","Explorer","Edge","Ranger","Expedition","Bronco"],
+  otherModels:["Mustang","Maverick","Transit","E-Series","Flex","Taurus","EcoSport","Excursion","Crown Victoria","F-250","F-350"]
+},
+
+{
+  make:"Genesis",
+  slug:"genesis",
+  note:"Luxury Genesis vehicles serviced with advanced diagnostics and precision maintenance.",
+  models:["G70","G80","GV70","GV80"],
+  otherModels:["G90","GV60"]
+},
+
+{
+  make:"GMC",
+  slug:"gmc",
+  note:"Popular GMC models we service.",
+  models:["Sierra","Terrain","Acadia","Yukon"],
+  otherModels:["Canyon","Yukon XL","Envoy","Savana","Jimmy"]
+},
+
+{
+  make:"Honda",
+  slug:"honda",
+  note:"Popular Honda models we service.",
+  models:["Civic","Accord","CR-V","Pilot","HR-V","Odyssey","Ridgeline"],
+  otherModels:["Fit","Passport","Insight","Element","S2000","Prelude","CR-Z"]
+},
+
+{
+  make:"Hyundai",
+  slug:"hyundai",
+  note:"Popular Hyundai models we service.",
+  models:["Elantra","Sonata","Tucson","Santa Fe","Palisade"],
+  otherModels:["Kona","Venue","Azera","Genesis (older)","Veloster","Accent","Ioniq"]
+},
+
+{
+  make:"Infiniti",
+  slug:"infiniti",
+  note:"Popular Infiniti models we service.",
+  models:["Q50","QX60","QX80"],
+  otherModels:["Q60","QX50","QX55","QX30","G35","G37","FX35","FX45"]
+},
+
+{
+  make:"Jeep",
+  slug:"jeep",
+  note:"Popular Jeep models we service.",
+  models:["Wrangler","Grand Cherokee","Cherokee","Compass","Gladiator"],
+  otherModels:["Renegade","Wagoneer","Grand Wagoneer","Liberty","Patriot","Commander"]
+},
+
+{
+  make:"Kia",
+  slug:"kia",
+  note:"Popular Kia models we service.",
+  models:["Sportage","Sorento","Telluride","Optima","Forte"],
+  otherModels:["Soul","Rio","Stinger","K5","Carnival","Seltos","Niro"]
+},
+
+{
+  make:"Lamborghini",
+  slug:"lamborghini",
+  note:"Exotic and performance vehicles serviced with care.",
+  models:["Huracán","Urus"],
+  otherModels:["Aventador","Gallardo","Murciélago"]
+},
+
+{
+  make:"Lexus",
+  slug:"lexus",
+  note:"Popular Lexus models we service.",
+  models:["RX","ES","IS","NX","GX"],
+  otherModels:["LX","UX","LS","LC","RC","CT"]
+},
+
+{
+  make:"Lincoln",
+  slug:"lincoln",
+  note:"Popular Lincoln models we service.",
+  models:["Navigator","Aviator","Corsair"],
+  otherModels:["MKZ","MKX","MKT","Continental","Nautilus"]
+},
+
+{
+  make:"Mazda",
+  slug:"mazda",
+  note:"Popular Mazda models we service.",
+  models:["CX-5","CX-9","Mazda3","Mazda6","CX-30"],
+  otherModels:["CX-50","CX-90","MX-5 Miata","CX-3","RX-8","Tribute"]
+},
+
+{
+  make:"Mercedes-Benz",
+  slug:"mercedes-benz",
+  note:"Popular Mercedes-Benz models we service.",
+  models:["C-Class","E-Class","GLC","GLE"],
+  otherModels:["A-Class","S-Class","CLA","CLS","GLA","GLB","GLS","G-Class","Sprinter"]
+},
+
+{
+  make:"Mini",
+  slug:"mini",
+  note:"Mini models we service.",
+  models:["Cooper","Countryman"],
+  otherModels:["Clubman","Paceman","Convertible"]
+},
+
+{
+  make:"Mitsubishi",
+  slug:"mitsubishi",
+  note:"Popular Mitsubishi models we service.",
+  models:["Outlander","Outlander Sport"],
+  otherModels:["Eclipse Cross","Lancer","Mirage","Montero"]
+},
+
+{
+  make:"Nissan",
+  slug:"nissan",
+  note:"Popular Nissan models we service.",
+  models:["Rogue","Altima","Sentra","Murano","Pathfinder","Frontier"],
+  otherModels:["Maxima","Armada","Titan","Versa","Kicks","370Z","GT-R","Xterra"]
+},
+
+{
+  make:"Porsche",
+  slug:"porsche",
+  note:"Performance vehicles serviced with precision.",
+  models:["911","Cayenne","Macan"],
+  otherModels:["Panamera","Boxster","Cayman","Taycan","718"]
+},
+
+{
+  make:"Ram",
+  slug:"ram",
+  note:"Popular Ram trucks we service.",
+  models:["1500","2500","3500"],
+  otherModels:["ProMaster","ProMaster City","4500","5500","TRX"]
+},
+
+{
+  make:"Rivian",
+  slug:"rivian",
+  note:"Electric vehicles serviced with advanced diagnostics.",
+  models:["R1T","R1S"],
+  otherModels:[]
+},
+
+{
+  make:"Subaru",
+  slug:"subaru",
+  note:"Popular Subaru models we service.",
+  models:["Outback","Forester","Crosstrek","Impreza","Legacy","Ascent"],
+  otherModels:["WRX","BRZ","Baja","Tribeca","SVX"]
+},
+
+{
+  make:"Tesla",
+  slug:"tesla",
+  note:"Electric vehicles serviced with proper EV procedures.",
+  models:["Model 3","Model Y"],
+  otherModels:["Model S","Model X","Cybertruck"]
+},
+
+{
+  make:"Toyota",
+  slug:"toyota",
+  note:"Popular Toyota models we service.",
+  models:["Camry","Corolla","RAV4","Highlander","Tacoma","Tundra","4Runner","Sienna","Prius"],
+  otherModels:["Avalon","C-HR","Sequoia","Venza","Matrix","Yaris","Land Cruiser","Supra","Crown","GR86","Mirai"]
+},
+
+{
+  make:"Volkswagen",
+  slug:"volkswagen",
+  note:"Popular Volkswagen models we service.",
+  models:["Jetta","Passat","Tiguan","Atlas","Golf"],
+  otherModels:["Atlas Cross Sport","Taos","Beetle","Arteon","ID.4","CC"]
+},
+
+{
+  make:"Volvo",
+  slug:"volvo",
+  note:"Popular Volvo models we service.",
+  models:["XC40","XC60","XC90","S60"],
+  otherModels:["S90","V60","V90","C30","C70","XC70"]
+}
+
+];
+
+    const makeSelect = document.getElementById("makeSelect");
+    const modelsGrid = document.getElementById("modelsGrid");
+    const makeTitle = document.getElementById("makeTitle");
+    const makeNote = document.getElementById("makeNote");
+    
+
+    function slugify(s){
+      return String(s).toLowerCase()
+        .replace(/&/g,"and")
+        .replace(/[^a-z0-9]+/g,"-")
+        .replace(/(^-|-$)/g,"");
+    }
+    function modelImgPath(makeSlug, modelName){
+      const modelSlug = slugify(modelName);
+      return `assets/img/models/${makeSlug}/${modelSlug}.jpg`;
+    }
+
+    function renderModels(entry){
+  // Remove the previous “Additional models” note when switching makes
+  const oldExtra = document.getElementById("modelsExtra");
+  if (oldExtra) oldExtra.remove();
+
+  modelsGrid.innerHTML = "";
+  makeTitle.textContent = entry.make;
+  makeNote.textContent = entry.note || "";
+
+  entry.models.forEach(model => {
+    const imgSrc = modelImgPath(entry.slug, model);
+
+    const card = document.createElement("div");
+    card.className = "model-card";
+    card.innerHTML = `
+      <div class="model-thumb">
+        <img src="${imgSrc}" alt="${entry.make} ${model}" loading="lazy"
+          onerror="this.closest('.model-thumb').classList.add('noimg'); this.style.display='none';" />
+        <div class="model-noimg">Photo coming soon</div>
+      </div>
+      <div class="model-name">${model}</div>
+    `;
+    modelsGrid.appendChild(card);
+  });
+
+  // Add “Additional models serviced” note UNDER the grid
+  if (entry.otherModels && entry.otherModels.length){
+    const extra = document.createElement("div");
+    extra.id = "modelsExtra";
+    extra.className = "models-extra";
+    extra.innerHTML = `
+      <div class="models-extra-inner">
+        <strong>Additional models serviced:</strong>
+        ${entry.otherModels.join(" • ")}
+      </div>
+    `;
+    modelsGrid.insertAdjacentElement("afterend", extra);
+  }
+}
+
+    function buildDropdown(){
+      MAKES.forEach(m => {
+        const opt = document.createElement("option");
+        opt.value = m.slug;
+        opt.textContent = m.make;
+        makeSelect.appendChild(opt);
+      });
+    }
+
+    
+
+    buildDropdown();
+    
+
+    makeSelect.addEventListener("change", () => {
+      const selected = MAKES.find(m => m.slug === makeSelect.value);
+      if (selected) renderModels(selected);
+    });
+  </script>
+
+  <!-- Page-only styles (kept minimal, matches your site) -->
+  <style>
+    .models-grid{
+      display:grid;
+      grid-template-columns:repeat(4, 1fr);
+      gap:14px;
+    }
+    @media(max-width:980px){ .models-grid{ grid-template-columns:repeat(3,1fr);} }
+    @media(max-width:620px){ .models-grid{ grid-template-columns:repeat(2,1fr);} }
+
+    .model-card{
+      border:1px solid rgba(255,255,255,.12);
+      background: rgba(255,255,255,.05);
+      border-radius: 18px;
+      overflow:hidden;
+    }
+    .model-thumb{
+      position:relative;
+      height:140px;
+      background: rgba(255,255,255,.04);
+      border-bottom:1px solid rgba(255,255,255,.10);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+    }
+    .model-thumb img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      display:block;
+    }
+    .model-thumb .model-noimg{
+      display:none;
+      color: rgba(255,255,255,.70);
+      font-weight: 850;
+      font-size: 13px;
+    }
+    .model-thumb.noimg .model-noimg{
+      display:block;
+    }
+    .model-name{
+      padding:12px 12px;
+      font-weight: 950;
+      letter-spacing:-.2px;
+    }
+.models-extra{
+  margin-top:18px;
+}
+
+.models-extra-inner{
+  padding:14px 16px;
+  border-radius:16px;
+  background:rgba(255,255,255,.04);
+  border:1px solid rgba(255,255,255,.10);
+  color:rgba(255,255,255,.75);
+  font-size:14px;
+  line-height:1.7;
+}
+
+.models-extra-inner strong{
+  color:#ffd400;
+  font-weight:950;
+}
+
+/* Makes dropdown premium styling */
+/* Makes dropdown premium styling */
+#makeSelect{
+  background: linear-gradient(135deg,#ffd400,#ffea66);
+  color:#121212;
+  font-weight:900;
+  border:0;
+  border-radius:14px;
+  padding:12px 14px;
+  cursor:pointer;
+  box-shadow:0 10px 25px rgba(0,0,0,.35);
+  transition:all .2s ease;
+}
+
+#makeSelect:hover{
+  filter:brightness(1.05);
+  transform:translateY(-1px);
+}
+
+#makeSelect:focus{
+  outline:none;
+  box-shadow:0 0 0 3px rgba(255,212,0,.4);
+}
+  </style>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

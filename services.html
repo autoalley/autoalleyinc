@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Services | Automotive Alley</title>
+  <meta name="description" content="Auto repair and maintenance services in Arcade and Marilla, NY." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;650;800;900;950&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+</head>
+
+<body>
+  <header class="header">
+    <div class="container header-inner">
+
+      <a class="brand" href="index.html" aria-label="Automotive Alley Home">
+        <img src="assets/img/logo.png" alt="Automotive Alley logo">
+        <span><small></small></span>
+      </a>
+
+      <!-- Mobile Hamburger -->
+      <button
+        class="menu-btn"
+        type="button"
+        aria-controls="mobileMenu"
+        aria-expanded="false"
+        aria-label="Open menu"
+      >
+        <span></span><span></span><span></span>
+      </button>
+
+      <!-- FULLSCREEN Mobile Menu -->
+      <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+        <div class="mobile-menu__overlay" data-menu-close></div>
+
+        <div class="mobile-menu__panel" role="dialog" aria-modal="true" aria-label="Site menu">
+          <button class="menu-close" type="button" data-menu-close aria-label="Close menu">✕</button>
+
+          <nav class="mobile-nav" aria-label="Mobile">
+            <a data-nav href="index.html">Home</a>
+            <a data-nav href="services.html">Services</a>
+            <a data-nav href="locations.html">Locations</a>
+            <a data-nav href="gallery.html">Gallery</a>
+            <a data-nav href="about.html">About Us</a>
+            <a data-nav href="contact.html">Contact Us</a>
+            <a data-nav href="makes-models.html">Vehicles</a>
+          </nav>
+        </div>
+      </div>
+
+      <!-- Desktop Navigation -->
+      <nav class="nav" aria-label="Primary">
+        <a data-nav href="index.html">Home</a>
+        <a data-nav href="services.html">Services</a>
+        <a data-nav href="locations.html">Locations</a>
+        <a data-nav href="gallery.html">Gallery</a>
+        <a data-nav href="about.html">About Us</a>
+        <a data-nav href="contact.html">Contact Us</a>
+        <a data-nav href="makes-models.html">Vehicles</a>
+      </nav>
+
+      <!-- Desktop CTA -->
+      <div class="cta">
+        <div class="call-dropdown" data-default="arcade">
+          <button class="btn ghost call-toggle" type="button" aria-expanded="false" aria-haspopup="menu">
+            <span>Call</span>
+            <span class="chev" aria-hidden="true">▾</span>
+          </button>
+
+          <div class="call-menu" role="menu" aria-label="Call a location">
+            <a class="call-item" role="menuitem" href="tel:7167078010" data-loc="arcade">
+              <span class="pin" aria-hidden="true">📍</span>
+              <span class="call-text">
+                <b>Arcade</b>
+                <small>716-707-8010</small>
+              </span>
+            </a>
+
+            <a class="call-item" role="menuitem" href="tel:7167074010" data-loc="marilla">
+              <span class="pin" aria-hidden="true">📍</span>
+              <span class="call-text">
+                <b>Marilla</b>
+                <small>716-707-4010</small>
+              </span>
+            </a>
+          </div>
+        </div>
+
+        <a class="btn primary" href="schedule.html">Schedule</a>
+      </div>
+
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="card">
+        <span class="kicker">Services</span>
+        <h1 class="h1" style="margin-top:10px">What can we help you with?</h1>
+        <p class="lead">Click “Learn More” for what’s included, common symptoms, and what to expect.</p>
+      </div>
+
+      <div class="hr"></div>
+
+      <!-- 6 Services -->
+      <div class="grid">
+        <div class="card">
+          <img src="assets/img/svc-brakes.jpg" alt="Brake service" style="border-radius:16px;border:1px solid rgba(255,255,255,.12);margin-bottom:12px;max-height:180px;object-fit:cover;width:100%;">
+          <h3 style="margin:0 0 8px">Brakes</h3>
+          <p class="lead">Inspection, pads/rotors, and safe stopping power.</p>
+          <div class="cta">
+            <a class="btn" href="service-brakes.html">Learn More</a>
+            <a class="btn primary" href="schedule.html?service=brakes">Schedule</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="assets/img/svc-diagnostics.jpg" alt="Diagnostics" style="border-radius:16px;border:1px solid rgba(255,255,255,.12);margin-bottom:12px;max-height:180px;object-fit:cover;width:100%;">
+          <h3 style="margin:0 0 8px">Diagnostics</h3>
+          <p class="lead">Check engine light, electrical issues, noises & drivability.</p>
+          <div class="cta">
+            <a class="btn" href="service-diagnostics.html">Learn More</a>
+            <a class="btn primary" href="schedule.html?service=diagnostics">Schedule</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="assets/img/svc-oil.jpg" alt="Oil change" style="border-radius:16px;border:1px solid rgba(255,255,255,.12);margin-bottom:12px;max-height:180px;object-fit:cover;width:100%;">
+          <h3 style="margin:0 0 8px">Oil Service & Maintenance</h3>
+          <p class="lead">Correct oil spec, filter, and maintenance planning.</p>
+          <div class="cta">
+            <a class="btn" href="service-oil.html">Learn More</a>
+            <a class="btn primary" href="schedule.html?service=oil">Schedule</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="assets/img/svc-tires.jpg" alt="Tires" style="border-radius:16px;border:1px solid rgba(255,255,255,.12);margin-bottom:12px;max-height:180px;object-fit:cover;width:100%;">
+          <h3 style="margin:0 0 8px">Tires</h3>
+          <p class="lead">Mount & balance, rotation, flat repairs, and recommendations.</p>
+          <div class="cta">
+            <a class="btn" href="service-tires.html">Learn More</a>
+            <a class="btn primary" href="schedule.html?service=tires">Schedule</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="assets/img/svc-suspension.jpg" alt="Suspension" style="border-radius:16px;border:1px solid rgba(255,255,255,.12);margin-bottom:12px;max-height:180px;object-fit:cover;width:100%;">
+          <h3 style="margin:0 0 8px">Steering & Suspension</h3>
+          <p class="lead">Clunks, handling issues, uneven wear, and ride quality.</p>
+          <div class="cta">
+            <a class="btn" href="service-suspension.html">Learn More</a>
+            <a class="btn primary" href="schedule.html?service=suspension">Schedule</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="assets/img/svc-inspection.jpg" alt="NYS inspection" style="border-radius:16px;border:1px solid rgba(255,255,255,.12);margin-bottom:12px;max-height:180px;object-fit:cover;width:100%;">
+          <h3 style="margin:0 0 8px">NYS Inspection</h3>
+          <p class="lead">State inspection with clear pass/fail guidance.</p>
+          <div class="cta">
+            <a class="btn" href="service-inspection.html">Learn More</a>
+            <a class="btn primary" href="schedule.html?service=inspection">Schedule</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- MENU PRICES (FULL WIDTH, same layout as site) -->
+      <div class="hr"></div>
+
+      <span class="kicker">Service Menu</span>
+      <h2 style="margin:10px 0 24px;letter-spacing:-.2px">Common Maintenance Pricing</h2>
+
+      <div class="grid">
+
+        <div class="card">
+          <h3>Engine Oil Services</h3>
+
+          <div class="menu-row"><span>-Oil Service Package (up to 5 quarts)</span><b>$159.95</b></div>
+          <div class="menu-row"><span>-Premium Oil Service Package (up to 5 quarts)</span><b>$179.95</b></div>
+          <div class="menu-row"><span>-Diesel Oil Service Package (up to 7 quarts)</span><b>$159.95</b></div>
+          <div class="menu-row"><span>-Diesel Oil Service Package (up to 14 quarts)</span><b>$189.95</b></div>
+
+          <p class="note">Full Synthetic oil for all engine oil services</p>
+        </div>
+
+        <div class="card">
+          <h3>Tire / Wheel Services</h3>
+
+          <div class="menu-row"><span>-Alignment</span><b>$139.95</b></div>
+          <div class="menu-row"><span>-Mount &amp; Balance / Tire</span><b>$29.95</b></div>
+          <div class="menu-row"><span>-Tire Rotation</span><b>$39.95</b></div>
+          <div class="menu-row"><span>-Flat Repair</span><b>$0.00</b></div>
+          <div class="menu-row"><span>-Balance &amp; Tire Rotation</span><b>$89.95</b></div>
+          <div class="menu-row"><span>-Road Force Balance</span><b>$189.95</b></div>
+        </div>
+
+        <div class="card">
+          <h3>Fluid Maintenance Services</h3>
+
+          <div class="menu-row"><span>-Cooling System Service</span><b>$169.95</b></div>
+          <div class="menu-row"><span>-Manual Transmission Service</span><b>$189.95</b></div>
+          <div class="menu-row"><span>-Auto Transmission Service</span><b>$309.95</b></div>
+          <div class="menu-row"><span>-CVT Transmission Service</span><b>$345.95</b></div>
+          <div class="menu-row"><span>-Power Steering Fluid Service</span><b>$125.95</b></div>
+          <div class="menu-row"><span>-Transfer Case Fluid Service</span><b>$179.95</b></div>
+          <div class="menu-row"><span>-Front Differential Service</span><b>$179.95</b></div>
+          <div class="menu-row"><span>-Rear Differential Service</span><b>$209.95</b></div>
+        </div>
+
+        <div class="card">
+          <h3>Fuel System Services</h3>
+
+          <div class="menu-row"><span>-Air Induction Service</span><b>$189.95</b></div>
+          <div class="menu-row"><span>-GDI (Gasoline Direct Injection)</span><b>$279.95</b></div>
+        </div>
+
+        <div class="card">
+          <h3>Brake System Services</h3>
+
+          <div class="menu-row"><span>-Brake Inspection</span><b>$79.95</b></div>
+          <div class="menu-row"><span>-Brake Fluid (Flush) Service</span><b>$119.95</b></div>
+          <div class="menu-row"><span>-Front Brake Caliper Service</span><b>$115.95</b></div>
+          <div class="menu-row"><span>-Rear Brake Caliper Service</span><b>$115.95</b></div>
+        </div>
+
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="grid">
+        <div>
+          <b>Automotive Alley</b><br>
+          <span class="small">Honest, professional auto repair in Western New York.</span>
+          <div class="hr"></div>
+          <span class="small"><b>Hours:</b> Mon–Thu 7:00am–6:00pm</span>
+        </div>
+        <div>
+          <b>Locations</b><br>
+          <span class="small">
+            <b>Arcade:</b> 11931 Rt 98, Arcade, NY 14009<br>
+            <b>Phone:</b> <a href="tel:7167078010">716-707-8010</a>
+          </span>
+          <div class="hr"></div>
+          <span class="small">
+            <b>Marilla:</b> 601 Two Rod Rd, Marilla, NY 14102<br>
+            <b>Phone:</b> <a href="tel:7167074010">716-707-4010</a>
+          </span>
+        </div>
+        <div>
+          <b>Quick Links</b><br>
+          <span class="small">
+            <a href="services.html"><b>Services</b></a><br>
+            <a href="about.html"><b>About Us</b></a><br>
+            <a href="gallery.html"><b>Gallery</b></a><br>
+            <a href="locations.html"><b>Maps &amp; Hours</b></a><br>
+            <a href="contact.html"><b>Contact Us</b></a><br>
+            <a href="makes-models.html"><b>Vehicles</b></a>
+          </span>
+          <div class="hr"></div>
+          <a class="btn primary" href="schedule.html">Schedule</a>
+        </div>
+      </div>
+
+      <div class="hr"></div>
+      <div class="small">© <span id="year"></span> Automotive Alley</div>
+    </div>
+  </footer>
+
+  <!-- Sticky Mobile Bottom Bar -->
+  <div class="mobilebar" aria-label="Mobile quick actions">
+    <div class="mobilebar-inner">
+
+      <div class="call-dropdown mobile-call" data-default="arcade">
+        <button class="btn ghost call-toggle" type="button" aria-expanded="false" aria-haspopup="menu">
+          <span>Call</span>
+          <span class="chev" aria-hidden="true">▾</span>
+        </button>
+
+        <div class="call-menu" role="menu" aria-label="Call a location">
+          <a class="call-item" role="menuitem" href="tel:7167078010" data-loc="arcade">
+            <span class="pin" aria-hidden="true">📍</span>
+            <span class="call-text"><b>Arcade</b><small>716-707-8010</small></span>
+          </a>
+          <a class="call-item" role="menuitem" href="tel:7167074010" data-loc="marilla">
+            <span class="pin" aria-hidden="true">📍</span>
+            <span class="call-text"><b>Marilla</b><small>716-707-4010</small></span>
+          </a>
+        </div>
+      </div>
+
+      <a class="primary" href="schedule.html">Schedule</a>
+      <a href="locations.html">Directions</a>
+    </div>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

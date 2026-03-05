@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Automotive Alley | Arcade & Marilla Auto Repair</title>
+  <meta name="description" content="Honest, professional auto repair in Arcade and Marilla, NY. Mon–Thu 7am–6pm. Schedule your visit today." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;650;800;900;950&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+</head>
+
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Automotive Alley Home">
+        <img src="assets/img/logo.png" alt="Automotive Alley logo">
+        <span><small></small></span>
+      </a>
+
+      <!-- Mobile hamburger (only shows on mobile via CSS) -->
+      <button
+        class="menu-btn"
+        type="button"
+        aria-controls="mobileMenu"
+        aria-expanded="false"
+        aria-label="Open menu"
+      >
+        <span></span><span></span><span></span>
+      </button>
+
+      <!-- Mobile menu (only functions on mobile via CSS/JS) -->
+      <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+        <div class="mobile-menu__overlay" data-menu-close></div>
+
+        <div class="mobile-menu__panel" role="dialog" aria-modal="true" aria-label="Site menu">
+          <button class="menu-close" type="button" data-menu-close aria-label="Close menu">✕</button>
+
+          <nav class="mobile-nav" aria-label="Mobile">
+            <a data-nav href="index.html">Home</a>
+            <a data-nav href="services.html">Services</a>
+            <a data-nav href="locations.html">Locations</a>
+            <a data-nav href="gallery.html">Gallery</a>
+            <a data-nav href="about.html">About Us</a>
+            <a data-nav href="contact.html">Contact Us</a>
+<a data-nav href="makes-models.html">Vehicles</a>
+          </nav>
+        </div>
+      </div>
+
+      <!-- Desktop nav (stays for web/desktop; hidden on mobile by CSS) -->
+      <nav class="nav" aria-label="Primary">
+        <a data-nav href="index.html">Home</a>
+        <a data-nav href="services.html">Services</a>
+        <a data-nav href="locations.html">Locations</a>
+        <a data-nav href="gallery.html">Gallery</a>
+        <a data-nav href="about.html">About Us</a>
+        <a data-nav href="contact.html">Contact Us</a>
+<a data-nav href="makes-models.html">Vehicles</a>
+      </nav>
+
+      <!-- Desktop header CTA (kept for web; hidden on mobile by CSS) -->
+      <div class="cta">
+        <div class="call-dropdown" data-default="arcade">
+  <button class="btn ghost call-toggle" type="button" aria-expanded="false" aria-haspopup="menu">
+    
+    <span>Call</span>
+    <span class="chev" aria-hidden="true">▾</span>
+  </button>
+
+  <div class="call-menu" role="menu" aria-label="Call a location">
+    <a class="call-item" role="menuitem" href="tel:7167078010" data-loc="arcade">
+      <span class="pin" aria-hidden="true">📍</span>
+      <span class="call-text">
+        <b>Arcade</b>
+        <small>716-707-8010</small>
+      </span>
+    </a>
+
+    <a class="call-item" role="menuitem" href="tel:7167074010" data-loc="marilla">
+      <span class="pin" aria-hidden="true">📍</span>
+      <span class="call-text">
+        <b>Marilla</b>
+        <small>716-707-4010</small>
+      </span>
+    </a>
+  </div>
+</div>
+        <a class="btn primary" href="schedule.html">Schedule</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+<div class="hero-box">
+        <div class="hero-badges">
+          <span class="badge">Family-Operated Since 2014</span>
+          <span class="badge">Modern Diagnostics & Digital Inspections</span>
+          <span class="badge">Customer-First Communication</span>
+        </div>
+        <h1>Automotive Repair Built on Trust.</h1>
+        <p>
+          Clear communication. Precision repairs. Confidence every mile.
+        </p>
+        <div class="cta">
+          <a class="btn primary" href="schedule.html">Schedule Appointment</a>
+          <a class="btn" href="services.html">Browse Services</a>
+          <a class="btn ghost" href="locations.html">Maps & Hours</a>
+        </div>
+</div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container two">
+        <div class="card">
+          <span class="kicker">Quick Info</span>
+          <h2 style="margin:10px 0 10px;letter-spacing:-.2px">2 Convenient Locations</h2>
+          <p class="lead">Hours: <b>Mon–Thu 7:00am–6:00pm</b>.</p>
+
+          <div class="list">
+            <div class="item">
+              <span class="dot"></span>
+              <div><b>Arcade Location</b><span>11931 NY-98, Arcade, NY 14009 • <a href="tel:7167078010">716-707-8010</a></span></div>
+            </div>
+            <div class="item">
+              <span class="dot"></span>
+              <div><b>Marilla Location</b><span>601 Two Rod Rd, Marilla, NY 14102 • <a href="tel:7167074010">716-707-4010</a></span></div>
+            </div>
+          </div>
+
+          <div class="hr"></div>
+          <div class="cta">
+            <a class="btn" href="locations.html">Directions</a>
+            
+          </div>
+        </div>
+
+        <div class="card soft">
+          <span class="kicker">Fast Scheduling</span>
+          <h2 style="margin:10px 0 10px;letter-spacing:-.2px">Start Here</h2>
+          <p class="lead">Pick a location and service. We’ll confirm your best time.</p>
+
+          <form class="form" action="schedule.html" method="get">
+            <div class="field">
+              <label for="location">Location</label>
+              <select id="location" name="location" required>
+                <option value="" selected disabled>Select…</option>
+                <option value="arcade">Arcade</option>
+                <option value="marilla">Marilla</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="service">Service</label>
+              <select id="service" name="service" required>
+                <option value="" selected disabled>Select…</option>
+                <option value="brakes">Brakes</option>
+                <option value="diagnostics">Diagnostics</option>
+                <option value="oil">Oil Change & Maintenance</option>
+                <option value="tires">Tires</option>
+                <option value="suspension">Steering & Suspension</option>
+                <option value="inspection">NYS Inspection</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <button class="btn primary" type="submit">Continue</button>
+            <p class="note">Prefer to call? Arcade: 716-707-8010 • Marilla: 716-707-4010</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="card">
+          <div class="grid">
+            <div class="card">
+              <h3 style="margin:0 0 6px">Modern Expertise</h3>
+              <p class="lead">We invest in training, equipment, and digital inspections to match today’s vehicles.</p>
+            </div>
+            <div class="card">
+              <h3 style="margin:0 0 6px">Transparent Recommendations</h3>
+              <p class="lead">Safety first, then performance, then budget-friendly planning.</p>
+            </div>
+            <div class="card">
+              <h3 style="margin:0 0 6px">Community-Focused</h3>
+              <p class="lead">We’re here for long-term relationships — not one-time transactions.</p>
+            </div>
+          </div>
+
+          <div class="hr"></div>
+
+          <div class="card soft">
+            <span class="kicker">Popular Services</span>
+            <h2 style="margin:10px 0 10px;letter-spacing:-.2px">Start With What Most Drivers Need</h2>
+            <p class="lead">Each page explains what’s included, symptoms, and what to expect.</p>
+            <div class="cta">
+              <a class="btn" href="service-brakes.html">Brakes</a>
+              <a class="btn" href="service-diagnostics.html">Diagnostics</a>
+              <a class="btn" href="service-oil.html">Oil Change</a>
+              <a class="btn primary" href="services.html">All Services</a>
+            </div>
+          </div>
+
+          <div class="hr"></div>
+
+          <div class="card">
+            <span class="kicker">Customer Feedback</span>
+            <h2 style="margin:10px 0 10px;letter-spacing:-.2px">What Customers Say</h2>
+
+            <div class="grid">
+              <div class="review">
+                <div class="stars">★★★★★</div>
+                <p class="lead" style="margin:10px 0 8px;color:rgba(255,255,255,.82)">
+                  “After a breakdown my car was towed to their shop. They explained the issue, gave me affordable options, did great work and got me back on the road safely. I’ll definitely bring my car here the next time an auto repair is needed.”
+                </p>
+                <div class="small muted"><b>— Allison R. (Arcade Customer Review)</b></div>
+              </div>
+              <div class="review">
+                <div class="stars">★★★★★</div>
+                <p class="lead" style="margin:10px 0 8px;color:rgba(255,255,255,.82)">
+                  “First time customer. Very impressed with the friendly efficient customer service. Went for an inspection and received an email itemizing everything that was inspected and its condition. Never experienced that anywhere else. Really impressive. Highly recommend.”
+                </p>
+                <div class="small muted"><b>— Barbara H. (Marilla Customer Review)</b></div>
+              </div>
+              <div class="review">
+                <div class="stars">★★★★★</div>
+                <p class="lead" style="margin:10px 0 8px;color:rgba(255,255,255,.82)">
+                  “Amazingly accommodating on short notice. Very polite and engaging service, I personally did not feel like a first time customer. With noted and pictured upcoming maintenance for your vehicle is reviewed with you and emailed in detail for records. Highly recommend to anyone that doesn't like handing their keys over to a stranger. Thank you Automotive Alley!”
+                </p>
+                <div class="small muted"><b>— The Pagemaster Cook (Arcade Customer Review)</b></div>
+              </div>
+            </div>
+
+            <div class="hr"></div>
+            <div class="cta">
+              <a class="btn" href="contact.html">Ask A Question</a>
+              <a class="btn primary" href="schedule.html">Schedule</a>
+            </div>
+          </div>
+
+          <div class="hr"></div>
+
+
+
+<div class="card soft">
+      <span class="kicker">Makes & Models</span>
+      <h2 style="margin:10px 0 10px;letter-spacing:-.2px">
+        Modern Vehicles & Classic Cars — All Under One Roof
+      </h2>
+
+      <p class="lead">
+        From today’s computer-controlled vehicles to vintage classics,
+        Automotive Alley provides professional diagnostics, maintenance,
+        and repair for a wide range of makes and models in Arcade and Marilla.
+      </p>
+
+      <div class="grid" style="margin-top:16px">
+        <div>
+          <h3 style="margin:0 0 8px">Domestic</h3>
+          <p class="muted">
+            Ford • Chevrolet • GMC • Dodge • Ram • Jeep • Buick • Cadillac
+          </p>
+        </div>
+
+        <div>
+          <h3 style="margin:0 0 8px">Asian Imports</h3>
+          <p class="muted">
+            Toyota • Honda • Subaru • Nissan • Hyundai • Kia • Mazda • Lexus
+          </p>
+        </div>
+
+        <div>
+          <h3 style="margin:0 0 8px">European</h3>
+          <p class="muted">
+            Volkswagen • BMW • Mercedes-Benz • Audi • Volvo
+          </p>
+        </div>
+      </div>
+
+      <div class="hr"></div>
+
+      <p class="lead" style="margin-bottom:0">
+        Have a classic car or specialty vehicle? We understand the care,
+        precision, and attention older vehicles require — and we treat
+        them with the respect they deserve.
+      </p>
+    </div>
+  </div>
+
+<div class="hr"></div>
+
+
+          <div class="card">
+            <span class="kicker">FAQ</span>
+            <h2 style="margin:10px 0 10px;letter-spacing:-.2px">Quick Answers</h2>
+
+            <div class="list">
+              <div class="faq-item">
+                <button class="faq-q" type="button">Do I need an appointment?<span>+</span></button>
+                <div class="faq-a">Appointments are recommended so we can reserve time for your vehicle. Use the Schedule page to request a time, and we’ll confirm.</div>
+              </div>
+              <div class="faq-item">
+                <button class="faq-q" type="button">What are your hours?<span>+</span></button>
+                <div class="faq-a">Both locations are open Monday–Thursday, 7:00am–6:00pm.</div>
+              </div>
+              <div class="faq-item">
+                <button class="faq-q" type="button">Do you provide estimates?<span>+</span></button>
+                <div class="faq-a">Yes. We provide clear recommendations and options. Safety-first priorities, and we’ll help plan the rest around your budget.</div>
+              </div>
+              <div class="faq-item">
+                <button class="faq-q" type="button">How do digital inspections work?<span>+</span></button>
+                <div class="faq-a">We use digital inspection technology to share notes and photos so you can see what we see and approve repairs with confidence.</div>
+              </div>
+            </div>
+
+            <div class="hr"></div>
+            <div class="cta">
+              <a class="btn" href="gallery.html">See Our Facilities</a>
+              <a class="btn primary" href="locations.html">Maps & Directions</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="grid">
+        <div>
+          <b>Automotive Alley</b><br>
+          <span class="small">Honest, professional auto repair in Western New York.</span>
+          <div class="hr"></div>
+          <span class="small"><b>Hours:</b> Mon–Thu 7:00am–6:00pm</span>
+        </div>
+        <div>
+          <b>Locations</b><br>
+          <span class="small">
+            <b>Arcade:</b> 11931 Rt 98, Arcade, NY 14009<br>
+            <b>Phone:</b> <a href="tel:7167078010">716-707-8010</a>
+          </span>
+          <div class="hr"></div>
+          <span class="small">
+            <b>Marilla:</b> 601 Two Rod Rd, Marilla, NY 14102<br>
+            <b>Phone:</b> <a href="tel:7167074010">716-707-4010</a>
+          </span>
+        </div>
+        <div>
+          <b>Quick Links</b><br>
+          <span class="small">
+            <a href="services.html"><b>Services</b></a><br>
+            <a href="about.html"><b>About</b></a><br>
+            <a href="gallery.html"><b>Gallery</b></a><br>
+            <a href="locations.html"><b>Maps & Hours</b></a><br>
+            <a href="contact.html"><b>Contact</b></a>
+          </span>
+          <div class="hr"></div>
+          <a class="btn primary" href="schedule.html">Schedule</a>
+        </div>
+      </div>
+
+      <div class="hr"></div>
+      <div class="small">© <span id="year"></span> Automotive Alley</div>
+    </div>
+  </footer>
+
+  <!-- Sticky Mobile Bottom Bar -->
+  <div class="mobilebar" aria-label="Mobile quick actions">
+  <div class="mobilebar-inner">
+
+    <!-- Call dropdown -->
+    <div class="call-dropdown mobile-call" data-default="arcade">
+      <button class="btn ghost call-toggle" type="button" aria-expanded="false" aria-haspopup="menu">
+        
+        <span>Call</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+
+      <div class="call-menu" role="menu" aria-label="Call a location">
+        <a class="call-item" role="menuitem" href="tel:7167078010" data-loc="arcade">
+          <span class="pin" aria-hidden="true">📍</span>
+          <span class="call-text"><b>Arcade</b><small>716-707-8010</small></span>
+        </a>
+        <a class="call-item" role="menuitem" href="tel:7167074010" data-loc="marilla">
+          <span class="pin" aria-hidden="true">📍</span>
+          <span class="call-text"><b>Marilla</b><small>716-707-4010</small></span>
+        </a>
+      </div>
+    </div>
+
+    <a class="primary" href="schedule.html">Schedule</a>
+    <a href="locations.html">Directions</a>
+  </div>
+</div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
